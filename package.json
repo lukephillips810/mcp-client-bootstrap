@@ -1,0 +1,17 @@
+{
+  "name": "@lukephillips810/mcp-client-bootstrap",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/setup.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1"
+  },
+  "engines": {
+    "node": ">=22.14"
+  }
+}
